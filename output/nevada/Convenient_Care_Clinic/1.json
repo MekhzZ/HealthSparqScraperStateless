@@ -1,0 +1,282 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "fullName": "Minuteclinic Diagnostic of Nevada"
+            },
+            "location": {
+                "name": "Minuteclinic Diagnostic of Nevada",
+                "address": {
+                    "line1": "4755 W. ANN RD.",
+                    "city": "N. LAS VEGAS",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89031",
+                    "county": "Clark"
+                },
+                "phone": "(866) 389-2727",
+                "distance": 273.9,
+                "providerLocationKey": "265249680002402-3053513296756269",
+                "id": 3053513296756269,
+                "latitude": 36.260868,
+                "longitude": -115.20647,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 8,
+            "searchRelevantLocationIds": [
+                "7564448298986930",
+                "3621874649105550",
+                "7160464647439057",
+                "4748265081068239",
+                "3053513296756269",
+                "8116177681147916",
+                "5769913725745769",
+                "5727641266187740"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1007464|4755 W ANN RDN. LAS VEGASNV89031"
+            ],
+            "totalLocationCount": 8,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Convenient Care Clinic",
+                        "Urgent Care"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 830,
+                        "monHourTo": 1930,
+                        "tueHourFrom": 830,
+                        "tueHourTo": 1930,
+                        "wedHourFrom": 830,
+                        "wedHourTo": 1930,
+                        "thuHourFrom": 830,
+                        "thuHourTo": 1930,
+                        "friHourFrom": 830,
+                        "friHourTo": 1930,
+                        "satHourFrom": 900,
+                        "satHourTo": 1730,
+                        "sunHourFrom": 900,
+                        "sunHourTo": 1630,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(866) 389-2727",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.cvs.com/minuteclinic"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(401) 287-0316",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1730266537"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [
+                {
+                    "content": "MinuteClinic is a convenience care clinic staffed by nurse practitioners and physician associates who can administer common vaccinations, provide wellness services, diagnose certain common acute and chronic conditions and illnesses, and can write prescriptions, if medically appropriate. MinuteClinic is not \u201cUrgent Care\u201d, and thus not for more serious illnesses or significant injuries, or care needing x-ray or stiches. To confirm MinuteClinic services, visit https://www.cvs.com/minuteclinic",
+                    "type": "important",
+                    "links": []
+                }
+            ],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1007464|4755 W ANN RDN. LAS VEGASNV89031",
+            "id": 265249680002402,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 1,
+    "pageStartNumber": 1,
+    "pageEndNumber": 1,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "44067817-bb06-4fc9-931b-213aa11049bf",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}

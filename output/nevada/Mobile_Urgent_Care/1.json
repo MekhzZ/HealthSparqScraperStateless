@@ -1,0 +1,272 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "fullName": "Doctoroo"
+            },
+            "location": {
+                "name": "Doctoroo",
+                "address": {
+                    "line1": "1181 GRIER DR., #C",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89119",
+                    "county": "Clark"
+                },
+                "phone": "(888) 888-9930",
+                "distance": 287.8,
+                "providerLocationKey": "2885468704809816-6712494081191972",
+                "id": 6712494081191972,
+                "latitude": 36.06784,
+                "longitude": -115.13784,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "6712494081191972"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1009624|1181 GRIER DR CLas VegasNV89119"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Emergency Medicine",
+                        "Mobile Urgent Care",
+                        "Urgent Care"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 2359,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 2359,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 2359,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 2359,
+                        "friHourFrom": 700,
+                        "friHourTo": 2359,
+                        "satHourFrom": 700,
+                        "satHourTo": 2359,
+                        "sunHourFrom": 700,
+                        "sunHourTo": 2359,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(888) 888-9930",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 837-1913",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1538729322"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [
+                {
+                    "content": "Mobile Emergency and Urgent Care Only. Services Limited to Clark County and Washoe County",
+                    "type": "important",
+                    "links": []
+                }
+            ],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1009624|1181 GRIER DR CLas VegasNV89119",
+            "id": 2885468704809816,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 1,
+    "pageStartNumber": 1,
+    "pageEndNumber": 1,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "4f4a2a61-7bdb-4816-a8a2-656c97ff3644",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}

@@ -1,0 +1,2409 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care Centennial"
+            },
+            "location": {
+                "name": "Fresenius Medical Care Centennial",
+                "address": {
+                    "line1": "7465 W. Azure Dr.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89130",
+                    "county": "Clark"
+                },
+                "phone": "(702) 395-2602",
+                "distance": 272.3,
+                "providerLocationKey": "8340573506758637-3530981250250843",
+                "id": 3530981250250843,
+                "latitude": 36.27359,
+                "longitude": -115.258415,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "3530981250250843"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2233915|7465 W Azure DrLas VegasNV89130"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 395-2602",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 656-1503",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Wheelchair accessible"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Parking",
+                        "Restroom",
+                        "Exam Table Scale",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1780822833"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2233915|7465 W Azure DrLas VegasNV89130",
+            "id": 8340573506758637,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Kidney Care Fire Mesa"
+            },
+            "location": {
+                "name": "Fresenius Kidney Care Fire Mesa",
+                "address": {
+                    "line1": "2450 Fire Mesa St., #120",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 384-2242",
+                "distance": 276.9,
+                "providerLocationKey": "1827293292337332-542630701607561",
+                "id": 542630701607561,
+                "latitude": 36.205364,
+                "longitude": -115.256805,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "542630701607561"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2233812|2450 Fire Mesa St 120Las VegasNV89128"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 384-2242",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 384-2262",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1508807231"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2233812|2450 Fire Mesa St 120Las VegasNV89128",
+            "id": 1827293292337332,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care Northwest Las Vegas"
+            },
+            "location": {
+                "name": "Fresenius Medical Care Northwest Las Vegas",
+                "address": {
+                    "line1": "2450 Fire Mesa St., #120",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 233-8801",
+                "distance": 276.9,
+                "providerLocationKey": "5924568346044186-542630701607561",
+                "id": 542630701607561,
+                "latitude": 36.205364,
+                "longitude": -115.256805,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "542630701607561"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2234442|2450 Fire Mesa St 120Las VegasNV89128"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 1430,
+                        "monHourTo": 2330,
+                        "tueHourFrom": 1430,
+                        "tueHourTo": 1300,
+                        "wedHourFrom": 1430,
+                        "wedHourTo": 2330,
+                        "thuHourFrom": 1430,
+                        "thuHourTo": 1300,
+                        "friHourFrom": 1430,
+                        "friHourTo": 2330,
+                        "satHourFrom": 1430,
+                        "satHourTo": 1300,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 233-8801",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 228-6477",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1629180526"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2234442|2450 Fire Mesa St 120Las VegasNV89128",
+            "id": 5924568346044186,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care West Sahara"
+            },
+            "location": {
+                "name": "Fresenius Medical Care West Sahara",
+                "address": {
+                    "line1": "7710 W. Sahara Ave., #120",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89117",
+                    "county": "Clark"
+                },
+                "phone": "(702) 243-2763",
+                "distance": 280.9,
+                "providerLocationKey": "2634275102872679-5853157245601659",
+                "id": 5853157245601659,
+                "latitude": 36.144684,
+                "longitude": -115.25947,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5853157245601659"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2233925|7710 W Sahara Ave 120Las VegasNV89117"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 243-2763",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 243-9661",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1841516887"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2233925|7710 W Sahara Ave 120Las VegasNV89117",
+            "id": 2634275102872679,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care Northeast"
+            },
+            "location": {
+                "name": "Fresenius Medical Care Northeast",
+                "address": {
+                    "line1": "321 N. Nellis Blvd.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89110",
+                    "county": "Clark"
+                },
+                "phone": "(702) 531-3558",
+                "distance": 282.3,
+                "providerLocationKey": "7813891584868234-5458380259590415",
+                "id": 5458380259590415,
+                "latitude": 36.167953,
+                "longitude": -115.063835,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5458380259590415"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2234006|321 N Nellis BlvdLas VegasNV89110"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 531-3558",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 531-3568",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1134493265"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2234006|321 N Nellis BlvdLas VegasNV89110",
+            "id": 7813891584868234,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care Desert Inn"
+            },
+            "location": {
+                "name": "Fresenius Medical Care Desert Inn",
+                "address": {
+                    "line1": "2543 S. Bruce St., #100",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89169",
+                    "county": "Clark"
+                },
+                "phone": "(702) 735-5477",
+                "distance": 282.9,
+                "providerLocationKey": "2605807794329577-4877200529652030",
+                "id": 4877200529652030,
+                "latitude": 36.14333,
+                "longitude": -115.127495,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "4877200529652030"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2234440|2543 S Bruce St 100Las VegasNV89169"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 330,
+                        "monHourTo": 2230,
+                        "tueHourFrom": 330,
+                        "tueHourTo": 2230,
+                        "wedHourFrom": 330,
+                        "wedHourTo": 2230,
+                        "thuHourFrom": 330,
+                        "thuHourTo": 2230,
+                        "friHourFrom": 330,
+                        "friHourTo": 2230,
+                        "satHourFrom": 330,
+                        "satHourTo": 2230,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 735-5477",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7604",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1568574465"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2234440|2543 S Bruce St 100Las VegasNV89169",
+            "id": 2605807794329577,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Kidney Care Spring Valley - Las Vegas"
+            },
+            "location": {
+                "name": "Fresenius Kidney Care Spring Valley - Las Vegas",
+                "address": {
+                    "line1": "5815 S. Rainbow Blvd.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89118",
+                    "county": "Clark"
+                },
+                "phone": "(702) 247-6761",
+                "distance": 285.2,
+                "providerLocationKey": "5518268318601195-5421949826520984",
+                "id": 5421949826520984,
+                "latitude": 36.08286,
+                "longitude": -115.24347,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5421949826520984"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2233878|5815 S Rainbow BlvdLas VegasNV89118"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 247-6761",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 242-6816",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1033340187"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2233878|5815 S Rainbow BlvdLas VegasNV89118",
+            "id": 5518268318601195,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care South Rainbow"
+            },
+            "location": {
+                "name": "Fresenius Medical Care South Rainbow",
+                "address": {
+                    "line1": "7040 W. Sunset Rd.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89113",
+                    "county": "Clark"
+                },
+                "phone": "(702) 248-1807",
+                "distance": 286.0,
+                "providerLocationKey": "5553295277311995-7885322270445652",
+                "id": 7885322270445652,
+                "latitude": 36.071186,
+                "longitude": -115.24534,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "7885322270445652"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2233899|7040 W Sunset RdLas VegasNV89113"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 248-1807",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 362-5699",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1790960300"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2233899|7040 W Sunset RdLas VegasNV89113",
+            "id": 5553295277311995,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Kidney Care Warm Springs Dialysis"
+            },
+            "location": {
+                "name": "Fresenius Kidney Care Warm Springs Dialysis",
+                "address": {
+                    "line1": "255 E. Warm Springs Rd.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89119",
+                    "county": "Clark"
+                },
+                "phone": "(702) 614-3009",
+                "distance": 288.2,
+                "providerLocationKey": "3447668910478790-6440415086996955",
+                "id": 6440415086996955,
+                "latitude": 36.05656,
+                "longitude": -115.16052,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "6440415086996955"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2354922|255 E Warm Springs RdLas VegasNV89119"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 614-3009",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 614-3032",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1184272460"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2354922|255 E Warm Springs RdLas VegasNV89119",
+            "id": 3447668910478790,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Kidney Care Union Village Dialysis"
+            },
+            "location": {
+                "name": "Fresenius Kidney Care Union Village Dialysis",
+                "address": {
+                    "line1": "1051 Wellness Pl., #100",
+                    "city": "Henderson",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89011",
+                    "county": "Clark"
+                },
+                "phone": "(725) 220-8575",
+                "distance": 289.0,
+                "providerLocationKey": "7851817911446040-6944178484150879",
+                "id": 6944178484150879,
+                "latitude": 36.07427,
+                "longitude": -115.029686,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "6944178484150879"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2450034|1051 Wellness Pl 100HendersonNV89011"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 500,
+                        "monHourTo": 1800,
+                        "tueHourFrom": 500,
+                        "tueHourTo": 1800,
+                        "wedHourFrom": 500,
+                        "wedHourTo": 1800,
+                        "thuHourFrom": 500,
+                        "thuHourTo": 1800,
+                        "friHourFrom": 500,
+                        "friHourTo": 1800,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(725) 220-8575",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(725) 220-8580",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1972139780"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2450034|1051 Wellness Pl 100HendersonNV89011",
+            "id": 7851817911446040,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Fresenius Medical Care Oasis"
+            },
+            "location": {
+                "name": "Fresenius Medical Care Oasis",
+                "address": {
+                    "line1": "1661 W. Horizon Ridge Pkwy., #101",
+                    "city": "Henderson",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89012",
+                    "county": "Clark"
+                },
+                "phone": "(702) 614-4301",
+                "distance": 292.6,
+                "providerLocationKey": "2115438003775867-4915584559367027",
+                "id": 4915584559367027,
+                "latitude": 36.013924,
+                "longitude": -115.05857,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "4915584559367027"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2447997|1661 W Horizon Ridge Pkwy 101HendersonNV89012"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Dialysis",
+                        "Dialysis Center"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 400,
+                        "monHourTo": 1530,
+                        "tueHourFrom": 500,
+                        "tueHourTo": 1515,
+                        "wedHourFrom": 400,
+                        "wedHourTo": 1530,
+                        "thuHourFrom": 400,
+                        "thuHourTo": 1530,
+                        "friHourFrom": 400,
+                        "friHourTo": 1530,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 614-4301",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 614-4309",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1487040689"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2447997|1661 W Horizon Ridge Pkwy 101HendersonNV89012",
+            "id": 2115438003775867,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 11,
+    "pageStartNumber": 1,
+    "pageEndNumber": 11,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "41462284-5dfa-414e-ac3e-b90edd6aafc4",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}

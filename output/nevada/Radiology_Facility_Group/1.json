@@ -1,0 +1,1713 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "fullName": "Radiology Associates of Nevada"
+            },
+            "location": {
+                "name": "Radiology Associates of Nevada",
+                "address": {
+                    "line1": "1299 Bertha Howe Ave.",
+                    "city": "Mesquite",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89027",
+                    "county": "Clark"
+                },
+                "phone": "(702) 346-8040",
+                "distance": 262.3,
+                "providerLocationKey": "1208767455594592-5243008308414817",
+                "id": 5243008308414817,
+                "latitude": 36.810036,
+                "longitude": -114.115906,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 12,
+            "searchRelevantLocationIds": [
+                "4127058875770832",
+                "7925863870672731",
+                "3876429237874481",
+                "1504061416371074",
+                "3734185334781774",
+                "1267704379410386",
+                "1277747502321942",
+                "5243008308414817",
+                "4306826019380402",
+                "7408476036011100",
+                "7362299627183920",
+                "5666407036759836"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2363101|1299 Bertha Howe AveMesquiteNV89027"
+            ],
+            "totalLocationCount": 12,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Radiology",
+                        "Radiology Facility Group"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 346-8040",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(858) 244-3504",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1487606026"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2363101|1299 Bertha Howe AveMesquiteNV89027",
+            "id": 1208767455594592,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Desert Radiologists"
+            },
+            "location": {
+                "name": "Desert Radiologists",
+                "address": {
+                    "line1": "1397 South Loop Rd., #100",
+                    "city": "Pahrump",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89048",
+                    "county": "Nye"
+                },
+                "phone": "(702) 759-8600",
+                "distance": 269.7,
+                "providerLocationKey": "3126394344296320-1230152009959987",
+                "id": 1230152009959987,
+                "latitude": 36.199368,
+                "longitude": -115.970375,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "affiliationCount": {
+                    "groupCount": 2,
+                    "hospitalCount": 0
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 10,
+            "searchRelevantLocationIds": [
+                "1289515464357257",
+                "8488339667686654",
+                "9003961199861230",
+                "8154329152934015",
+                "1230152009959987",
+                "3137411498707002",
+                "3479441685005885",
+                "7174479544824805",
+                "5333024831212952",
+                "8235101296814674"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1010113|1397 South Loop Rd 100PahrumpNV89048"
+            ],
+            "totalLocationCount": 10,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Radiology",
+                        "Radiology Facility Group"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 700,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 759-8600",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(775) 505-3179",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1578584678"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1010113|1397 South Loop Rd 100PahrumpNV89048",
+            "id": 3126394344296320,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Southwest Medical Associates"
+            },
+            "location": {
+                "name": "Southwest Medical Associates",
+                "address": {
+                    "line1": "7061 Grand Montecito Pkwy.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89149",
+                    "county": "Clark"
+                },
+                "phone": "(702) 877-5199",
+                "distance": 270.9,
+                "providerLocationKey": "2323169976557180-8409390274289824",
+                "id": 8409390274289824,
+                "latitude": 36.28888,
+                "longitude": -115.28432,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "affiliationCount": {
+                    "groupCount": 11,
+                    "hospitalCount": 0
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 33,
+            "searchRelevantLocationIds": [
+                "6373091939510905",
+                "7009625549285690",
+                "1583097199119920",
+                "5767401387197268",
+                "5992870875287986",
+                "998166900743073",
+                "5334646081213199",
+                "1105890633712709",
+                "265257601704165",
+                "7418180947100482",
+                "5152459637335646",
+                "204437127133329",
+                "1465920431779828",
+                "8602145476498332",
+                "2062082847595205",
+                "7684721010427323",
+                "8473465095155729",
+                "1942020039640108",
+                "3489227774309257",
+                "543620887566385",
+                "6779933252239081",
+                "8409390274289824",
+                "7653774634744642",
+                "3493939351475764",
+                "1193164491158849",
+                "286406346196430",
+                "6957349154350956",
+                "8441278052458749",
+                "592569658869451",
+                "1685231712569613",
+                "2828312747295024",
+                "1304795940466169",
+                "2419359592888160"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1010424|7061 Grand Montecito PkwyLas VegasNV89149"
+            ],
+            "totalLocationCount": 33,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Family Practice",
+                        "Internal Medicine",
+                        "Obstetrics & Gynecology",
+                        "Pediatrics",
+                        "Radiology Facility Group",
+                        "Urgent Care"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 877-5199",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.smalv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 750-3808",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Wheelchair accessible"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": [
+                        "Compliant Exam Rooms"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Parking",
+                        "Restroom"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1659346005"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1010424|7061 Grand Montecito PkwyLas VegasNV89149",
+            "id": 2323169976557180,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Steinberg Diagnostic Medical Imaging Centers"
+            },
+            "location": {
+                "name": "Steinberg Diagnostic Medical Imaging Centers",
+                "address": {
+                    "line1": "6925 N. Durango Dr.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89149",
+                    "county": "Clark"
+                },
+                "phone": "(702) 732-6000",
+                "distance": 271.0,
+                "providerLocationKey": "4214975412061606-6186637401994339",
+                "id": 6186637401994339,
+                "latitude": 36.285835,
+                "longitude": -115.289215,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "affiliationCount": {
+                    "groupCount": 1,
+                    "hospitalCount": 0
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 11,
+            "searchRelevantLocationIds": [
+                "2109903200419657",
+                "6186637401994339",
+                "5505565782571408",
+                "9003961199861230",
+                "2790071930831457",
+                "1643297275348356",
+                "7981343384360339",
+                "6713109865611229",
+                "8184975903151825",
+                "315051981759009",
+                "8320668217268281"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1010504|6925 N Durango DrLas VegasNV89149"
+            ],
+            "totalLocationCount": 11,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Radiology Facility Group"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 700,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 732-6000",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.sdmi-lv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 732-6071",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Wheelchair accessible",
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": [
+                        "Compliant Exam Rooms"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Parking",
+                        "Restroom",
+                        "Exam Table Scale",
+                        "Exam Table/Chairs",
+                        "Portable Lifts",
+                        "Radiologic Equipment"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1568462034"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1010504|6925 N Durango DrLas VegasNV89149",
+            "id": 4214975412061606,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Direct Mobile Imaging"
+            },
+            "location": {
+                "name": "Direct Mobile Imaging",
+                "address": {
+                    "line1": "2921 N. Tenaya Way",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 586-3005",
+                "distance": 276.4,
+                "providerLocationKey": "4588407027817431-8734516774710280",
+                "id": 8734516774710280,
+                "latitude": 36.214172,
+                "longitude": -115.25102,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "8734516774710280"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1008667|2921 N Tenaya Way Las VegasNV89128"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Radiology Facility Group"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 0,
+                        "monHourTo": 0,
+                        "tueHourFrom": 0,
+                        "tueHourTo": 0,
+                        "wedHourFrom": 0,
+                        "wedHourTo": 0,
+                        "thuHourFrom": 0,
+                        "thuHourTo": 0,
+                        "friHourFrom": 0,
+                        "friHourTo": 0,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 586-3005",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 586-0391",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1740689470"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1008667|2921 N Tenaya Way Las VegasNV89128",
+            "id": 4588407027817431,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Pueblo Medical Imaging Center"
+            },
+            "location": {
+                "name": "Pueblo Medical Imaging Center",
+                "address": {
+                    "line1": "8551 W. Lake Mead Blvd., #150",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 228-0031",
+                "distance": 277.0,
+                "providerLocationKey": "255446302821373-5666407036759836",
+                "id": 5666407036759836,
+                "latitude": 36.198215,
+                "longitude": -115.28176,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 4,
+            "searchRelevantLocationIds": [
+                "3832181847910971",
+                "4306826019380402",
+                "5822341201624992",
+                "5666407036759836"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2394962|8551 W Lake Mead Blvd 150Las VegasNV89128"
+            ],
+            "totalLocationCount": 4,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Radiology",
+                        "Radiology Facility Group"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 2100,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 2100,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 2100,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 2100,
+                        "friHourFrom": 700,
+                        "friHourTo": 2100,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 228-0031",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.pmilv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 228-7253",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1952353591"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2394962|8551 W Lake Mead Blvd 150Las VegasNV89128",
+            "id": 255446302821373,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Radiology Specialists"
+            },
+            "location": {
+                "name": "Radiology Specialists",
+                "address": {
+                    "line1": "3006 S Maryland Pkwy., First Floor",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89109",
+                    "county": "Clark"
+                },
+                "phone": "(702) 731-8800",
+                "distance": 283.3,
+                "providerLocationKey": "3516049406642069-878572329341907",
+                "id": 878572329341907,
+                "latitude": 36.13549,
+                "longitude": -115.13536,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 4,
+            "searchRelevantLocationIds": [
+                "7882875730482814",
+                "878572329341907",
+                "2140498899301913",
+                "3693325361216986"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1010173|3006 S Maryland Pkwy First FloorLas VegasNV89109"
+            ],
+            "totalLocationCount": 4,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Radiology Facility Group"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 730,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 730,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 730,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 730,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 730,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 731-8800",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 942-4124",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1437196979"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1010173|3006 S Maryland Pkwy First FloorLas VegasNV89109",
+            "id": 3516049406642069,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 7,
+    "pageStartNumber": 1,
+    "pageEndNumber": 7,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "7cc55cb7-f93f-4e61-ae17-91f288d09074",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}

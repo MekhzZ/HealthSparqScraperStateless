@@ -1,0 +1,2412 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "fullName": "Omnia Care, LLC"
+            },
+            "location": {
+                "name": "Omnia Care, LLC",
+                "address": {
+                    "line1": "350 Falcon Ridge Pkwy., #101",
+                    "city": "Mesquite",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89027",
+                    "county": "Clark"
+                },
+                "phone": "(702) 849-0585",
+                "distance": 262.6,
+                "providerLocationKey": "7141701893232527-8652340089587087",
+                "id": 8652340089587087,
+                "latitude": 36.808884,
+                "longitude": -114.10977,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "8652340089587087"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3255230|350 Falcon Ridge Pkwy 101MesquiteNV89027"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 1,
+                        "monHourTo": 2359,
+                        "tueHourFrom": 1,
+                        "tueHourTo": 2359,
+                        "wedHourFrom": 1,
+                        "wedHourTo": 2359,
+                        "thuHourFrom": 1,
+                        "thuHourTo": 2359,
+                        "friHourFrom": 1,
+                        "friHourTo": 2359,
+                        "satHourFrom": 1,
+                        "satHourTo": 2359,
+                        "sunHourFrom": 1,
+                        "sunHourTo": 2359,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 849-0585",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.omniacares.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 849-0614",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1902402894"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3255230|350 Falcon Ridge Pkwy 101MesquiteNV89027",
+            "id": 7141701893232527,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Nathan Adelson Hospice"
+            },
+            "location": {
+                "name": "Nathan Adelson Hospice",
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #350",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 733-0320",
+                "distance": 276.2,
+                "providerLocationKey": "1338676675304327-6561763108383525",
+                "id": 6561763108383525,
+                "latitude": 36.216755,
+                "longitude": -115.24947,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4532298913564103",
+                "6561763108383525"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2234309|3150 N Tenaya Way 350Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 0,
+                        "monHourTo": 2359,
+                        "tueHourFrom": 0,
+                        "tueHourTo": 2359,
+                        "wedHourFrom": 0,
+                        "wedHourTo": 2359,
+                        "thuHourFrom": 0,
+                        "thuHourTo": 2359,
+                        "friHourFrom": 0,
+                        "friHourTo": 2359,
+                        "satHourFrom": 0,
+                        "satHourTo": 2359,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 733-0320",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1639147051"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2234309|3150 N Tenaya Way 350Las VegasNV89128",
+            "id": 1338676675304327,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Red Rock Hospice"
+            },
+            "location": {
+                "name": "Red Rock Hospice",
+                "address": {
+                    "line1": "1811 S. Rainbow Blvd., #215",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89146",
+                    "county": "Clark"
+                },
+                "phone": "(702) 540-7707",
+                "distance": 280.7,
+                "providerLocationKey": "1185835900647613-7846178454867668",
+                "id": 7846178454867668,
+                "latitude": 36.150936,
+                "longitude": -115.24389,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "7846178454867668"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2400095|1811 S Rainbow Blvd 215Las VegasNV89146"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 800,
+                        "satHourTo": 1700,
+                        "sunHourFrom": 800,
+                        "sunHourTo": 1700,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 540-7707",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.redrockhospice.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 924-5052",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English",
+                        "Spanish",
+                        "Chinese",
+                        "American Sign Language",
+                        "Tagalog"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1922592385"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": [
+                        "Open 24 Hours",
+                        "Open 7 days a week"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2400095|1811 S Rainbow Blvd 215Las VegasNV89146",
+            "id": 1185835900647613,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Dynamic Hospice Care"
+            },
+            "location": {
+                "name": "Dynamic Hospice Care",
+                "address": {
+                    "line1": "2865 S. JONES BLVD.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89146",
+                    "county": "Clark"
+                },
+                "phone": "(702) 221-0080",
+                "distance": 281.9,
+                "providerLocationKey": "6976357926406060-5232954554789491",
+                "id": 5232954554789491,
+                "latitude": 36.137276,
+                "longitude": -115.22563,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5232954554789491"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3351649|2865 S JONES BLVDLas VegasNV89146"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 830,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 830,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 830,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 830,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 830,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 221-0080",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 995-9998",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English",
+                        "Russian",
+                        "Spanish",
+                        "Persian",
+                        "Tagalog"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1437725413"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3351649|2865 S JONES BLVDLas VegasNV89146",
+            "id": 6976357926406060,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Sierra Hospice & Palliative Care of Nevada"
+            },
+            "location": {
+                "name": "Sierra Hospice & Palliative Care of Nevada",
+                "address": {
+                    "line1": "9183 W. Flamingo Rd., #100",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89147",
+                    "county": "Clark"
+                },
+                "phone": "(702) 202-3441",
+                "distance": 282.5,
+                "providerLocationKey": "2122709645489349-6480658360247630",
+                "id": 6480658360247630,
+                "latitude": 36.113983,
+                "longitude": -115.29216,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "6480658360247630"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3899437|9183 W Flamingo Rd 100Las VegasNV89147"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 900,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 900,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 900,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 900,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 900,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 202-3441",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 975-9292",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1811625056"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3899437|9183 W Flamingo Rd 100Las VegasNV89147",
+            "id": 2122709645489349,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Brighton Hospice Nevada"
+            },
+            "location": {
+                "name": "Brighton Hospice Nevada",
+                "address": {
+                    "line1": "8945 W Russell Rd. #240",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89148",
+                    "county": "Clark"
+                },
+                "phone": "(702) 790-4013",
+                "distance": 284.6,
+                "providerLocationKey": "1553135744838586-8974550194773714",
+                "id": 8974550194773714,
+                "latitude": 36.084145,
+                "longitude": -115.28694,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "8974550194773714"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2400697|8945 W Russell Rd 240Las VegasNV89148"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 790-4013",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 790-4002",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1548700461"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2400697|8945 W Russell Rd 240Las VegasNV89148",
+            "id": 1553135744838586,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Unified Care Hospice"
+            },
+            "location": {
+                "name": "Unified Care Hospice",
+                "address": {
+                    "line1": "6069 S. Fort Apache Rd., #140",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89148",
+                    "county": "Clark"
+                },
+                "phone": "(702) 982-8266",
+                "distance": 284.8,
+                "providerLocationKey": "7310870212035179-3407288659221760",
+                "id": 3407288659221760,
+                "latitude": 36.078102,
+                "longitude": -115.29911,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "3407288659221760"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3564582|6069 S Fort Apache Rd 140Las VegasNV89148"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1630,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1630,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1630,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1630,
+                        "friHourFrom": 800,
+                        "friHourTo": 1630,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 982-8266",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 982-8125",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English",
+                        "Spanish",
+                        "Tagalog"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1679245765"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3564582|6069 S Fort Apache Rd 140Las VegasNV89148",
+            "id": 7310870212035179,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Christian Hospice LLC"
+            },
+            "location": {
+                "name": "Christian Hospice LLC",
+                "address": {
+                    "line1": "5523 S. EASTERN AVE.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89119",
+                    "county": "Clark"
+                },
+                "phone": "(702) 331-3911",
+                "distance": 286.6,
+                "providerLocationKey": "7570092418029183-3340509985710815",
+                "id": 3340509985710815,
+                "latitude": 36.08955,
+                "longitude": -115.11919,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "3340509985710815"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3256911|5523 S EASTERN AVELas VegasNV89119"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 830,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 830,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 830,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 830,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 830,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 331-3911",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 331-6229",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English",
+                        "Russian",
+                        "Spanish",
+                        "Korean",
+                        "Romanian, Moldavian",
+                        "French"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1083121453"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3256911|5523 S EASTERN AVELas VegasNV89119",
+            "id": 7570092418029183,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Covenant Hospice Care"
+            },
+            "location": {
+                "name": "Covenant Hospice Care",
+                "address": {
+                    "line1": "2713 E. Russell Rd.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89120",
+                    "county": "Clark"
+                },
+                "phone": "(702) 750-0212",
+                "distance": 286.9,
+                "providerLocationKey": "4749808957487708-5002539961227041",
+                "id": 5002539961227041,
+                "latitude": 36.086056,
+                "longitude": -115.11368,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5002539961227041"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2965828|2713 E Russell RdLas VegasNV89120"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 830,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 830,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 830,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 830,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 830,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 750-0212",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 750-0242",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1235533597"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2965828|2713 E Russell RdLas VegasNV89120",
+            "id": 4749808957487708,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Procare Hospice Of Nevada"
+            },
+            "location": {
+                "name": "Procare Hospice Of Nevada",
+                "address": {
+                    "line1": "8025 Amigo St.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89123",
+                    "county": "Clark"
+                },
+                "phone": "(702) 380-8300",
+                "distance": 289.2,
+                "providerLocationKey": "6652968464991732-264956646870122",
+                "id": 264956646870122,
+                "latitude": 36.043674,
+                "longitude": -115.15052,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "264956646870122"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2473126|8025 Amigo StLas VegasNV89123"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 380-8300",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 380-8302",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1700137395"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2473126|8025 Amigo StLas VegasNV89123",
+            "id": 6652968464991732,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Canyon Home Care & Hospice"
+            },
+            "location": {
+                "name": "Canyon Home Care & Hospice",
+                "address": {
+                    "line1": "3100 Needles Hwy., #500",
+                    "city": "Laughlin",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89029",
+                    "county": "Clark"
+                },
+                "phone": "(702) 868-1400",
+                "distance": 357.4,
+                "providerLocationKey": "4412384361924972-8902889944958154",
+                "id": 8902889944958154,
+                "latitude": 35.140675,
+                "longitude": -114.62189,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "8902889944958154"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3735154|3100 Needles Hwy 500LaughlinNV89029"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Home Health Care",
+                        "Hospice",
+                        "Hospice Facility"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 830,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 830,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 830,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 830,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 830,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 868-1400",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.canyonhomecare.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(801) 531-1949",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1558909390"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": [
+                        "Open 24 Hours",
+                        "Open 7 days a week"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3735154|3100 Needles Hwy 500LaughlinNV89029",
+            "id": 4412384361924972,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 11,
+    "pageStartNumber": 1,
+    "pageEndNumber": 11,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "79884069-cd84-4646-91b2-350238c80561",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}

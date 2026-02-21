@@ -1,0 +1,5085 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "firstName": "Maria",
+                "middleName": "K",
+                "lastName": "Nwokike",
+                "fullName": "Maria K Nwokike"
+            },
+            "location": {
+                "address": {
+                    "line1": "5105 Camino Al Norte, #100",
+                    "city": "North Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89031",
+                    "county": "Clark"
+                },
+                "phone": "(702) 750-2438",
+                "distance": 275.2,
+                "providerLocationKey": "1427247076796125-5294072724958861",
+                "id": 5294072724958861,
+                "latitude": 36.252876,
+                "longitude": -115.15357,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5294072724958861"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|10894|5105 Camino Al Norte 100North Las VegasNV89031"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 750-2438",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 750-2173",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 4138976206574540,
+                            "locationId": 5294072724958861,
+                            "name": "Frontier Medical & Behavioral Center",
+                            "address": {
+                                "line1": "5105 Camino Al Norte, #100",
+                                "city": "North Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89031",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "University Of Port Harcourt",
+                            "yearGraduated": "1991"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 4586892120494411,
+                            "locationId": 2227759750154601,
+                            "name": "Centennial Hills Hospital Medical Center",
+                            "address": {
+                                "line1": "6900 N. Durango Dr.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89149",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        },
+                        {
+                            "providerId": 5411071670068902,
+                            "locationId": 8157456356192174,
+                            "name": "Mountainview Hospital",
+                            "address": {
+                                "line1": "3100 N. Tenaya Way",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1689612624"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|10894|5105 Camino Al Norte 100North Las VegasNV89031",
+            "id": 1427247076796125,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Bijan",
+                "lastName": "Ahrari",
+                "fullName": "Bijan Ahrari"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "7841558525942412-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|14684|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Persian"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Teheran University Of Medical Sciences And Health Services",
+                            "yearGraduated": "2003"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 1047367993003029,
+                            "locationId": 3693325361216986,
+                            "name": "Southern Hills Hospital And Medical Center",
+                            "address": {
+                                "line1": "9300 W. Sunset Rd.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89148",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1679726467"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|14684|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 7841558525942412,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Serena",
+                "middleName": "A",
+                "lastName": "Klugh",
+                "fullName": "Serena A Klugh"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "3503753027363167-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|7896|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Morehouse School Of Medicine",
+                            "yearGraduated": "1997"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1225009988"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|7896|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 3503753027363167,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Samer",
+                "lastName": "Nakhle",
+                "fullName": "Samer Nakhle"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "3716132689310404-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|7115|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Arabic"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": "1355-0003"
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "University Of Damascus",
+                            "yearGraduated": "1991"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 1047367993003029,
+                            "locationId": 3693325361216986,
+                            "name": "Southern Hills Hospital And Medical Center",
+                            "address": {
+                                "line1": "9300 W. Sunset Rd.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89148",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1841281771"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|7115|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 3716132689310404,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Betsy",
+                "middleName": "M",
+                "lastName": "Palal",
+                "fullName": "Betsy M Palal"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "4404797177325993-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|12801|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "St. Christopher College Of Medicine",
+                            "yearGraduated": "2004"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 1047367993003029,
+                            "locationId": 3693325361216986,
+                            "name": "Southern Hills Hospital And Medical Center",
+                            "address": {
+                                "line1": "9300 W. Sunset Rd.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89148",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1376729079"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|12801|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 4404797177325993,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Sarah",
+                "middleName": "N",
+                "lastName": "Polis",
+                "fullName": "Sarah N Polis"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "60760515050837-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3821232|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Univ Of Damascus",
+                            "yearGraduated": "2015"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 4586892120494411,
+                            "locationId": 2227759750154601,
+                            "name": "Centennial Hills Hospital Medical Center",
+                            "address": {
+                                "line1": "6900 N. Durango Dr.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89149",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1265933154"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3821232|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 60760515050837,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Omid",
+                "lastName": "Rad Pour",
+                "fullName": "Omid Rad Pour"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "2470307919207372-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|16115|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Mashad University Of Medical Sciences",
+                            "yearGraduated": "2000"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1437367901"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|16115|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 2470307919207372,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Maryam",
+                "lastName": "Rivaz",
+                "fullName": "Maryam Rivaz"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "7156144594556602-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|16501|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://certificationmatters.org/",
+                        "boardCertification": [
+                            "Internal Medicine",
+                            "Endocrinology"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": []
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1679891006"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|16501|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 7156144594556602,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Nicholas",
+                "middleName": "J",
+                "lastName": "Vernetti",
+                "fullName": "Nicholas J Vernetti"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "7945537901405889-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|15746|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://certificationmatters.org/",
+                        "boardCertification": [
+                            "Endocrinology"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "University Of Missouri, Columbia",
+                            "yearGraduated": "2006"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 1047367993003029,
+                            "locationId": 3693325361216986,
+                            "name": "Southern Hills Hospital And Medical Center",
+                            "address": {
+                                "line1": "9300 W. Sunset Rd.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89148",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1407939317"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "White"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|15746|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 7945537901405889,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Gayoung",
+                "middleName": "K",
+                "lastName": "Yu",
+                "fullName": "Gayoung K Yu"
+            },
+            "location": {
+                "address": {
+                    "line1": "3150 N. Tenaya Way, #415",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 696-7256",
+                "distance": 276.2,
+                "providerLocationKey": "1051482549666574-3924705713240152",
+                "id": 3924705713240152,
+                "latitude": 36.21681,
+                "longitude": -115.24954,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "4118817659238033",
+                "3924705713240152"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3288415|3150 N Tenaya Way 415Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1600,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1600,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1600,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1600,
+                        "friHourFrom": 700,
+                        "friHourTo": 1600,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 696-7256",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.palmmedicalgroup.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 796-7256",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 1868409427120186,
+                            "locationId": 3924705713240152,
+                            "name": "Palm Medical Group, Nahkle MD",
+                            "address": {
+                                "line1": "3150 N. Tenaya Way, #415",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Korea University",
+                            "yearGraduated": "2009"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1740712462"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3288415|3150 N Tenaya Way 415Las VegasNV89128",
+            "id": 1051482549666574,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Molouk",
+                "lastName": "Rahnema",
+                "fullName": "Molouk Rahnema"
+            },
+            "location": {
+                "address": {
+                    "line1": "653 N. Town Center Dr., #504",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89144",
+                    "county": "Clark"
+                },
+                "phone": "(702) 701-8400",
+                "distance": 277.7,
+                "providerLocationKey": "6137908452428365-2766211766363076",
+                "id": 2766211766363076,
+                "latitude": 36.180565,
+                "longitude": -115.315926,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "2766211766363076"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|12183|653 N Town Center Dr 504Las VegasNV89144"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 730,
+                        "monHourTo": 430,
+                        "tueHourFrom": 730,
+                        "tueHourTo": 430,
+                        "wedHourFrom": 730,
+                        "wedHourTo": 430,
+                        "thuHourFrom": 730,
+                        "thuHourTo": 430,
+                        "friHourFrom": 730,
+                        "friHourTo": 1400,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 701-8400",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.valleyendolv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 701-8401",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 5217028889166030,
+                            "locationId": 2766211766363076,
+                            "name": "Valley Endocrinology",
+                            "address": {
+                                "line1": "653 N. Town Center Dr., #504",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89144",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Shiraz University",
+                            "yearGraduated": "1994"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": [
+                        "Compliant Exam Rooms"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Parking",
+                        "Restroom",
+                        "Exam Table Scale",
+                        "Scales"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1598968000"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|12183|653 N Town Center Dr 504Las VegasNV89144",
+            "id": 6137908452428365,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Amber",
+                "middleName": "L",
+                "lastName": "Champion",
+                "fullName": "Amber L Champion"
+            },
+            "location": {
+                "address": {
+                    "line1": "1707 W. Charleston Blvd., #290",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89102",
+                    "county": "Clark"
+                },
+                "phone": "(702) 671-6469",
+                "distance": 281.4,
+                "providerLocationKey": "7327169045011166-1059088817195316",
+                "id": 1059088817195316,
+                "latitude": 36.158016,
+                "longitude": -115.16433,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "1059088817195316"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|19714|1707 W Charleston Blvd 290Las VegasNV89102"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 671-6469",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.unlvhealth.org"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 870-0037",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://certificationmatters.org/",
+                        "boardCertification": [
+                            "Endocrinology"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 6717704589214762,
+                            "locationId": 1059088817195316,
+                            "name": "UNLV Medicine",
+                            "address": {
+                                "line1": "1707 W. Charleston Blvd., #290",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89102",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "Flinders University Of S. Australia",
+                            "yearGraduated": "2005"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1821258757"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "White"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|19714|1707 W Charleston Blvd 290Las VegasNV89102",
+            "id": 7327169045011166,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Michael",
+                "middleName": "G",
+                "lastName": "Uzmann",
+                "fullName": "Michael G Uzmann"
+            },
+            "location": {
+                "address": {
+                    "line1": "2980 S. Jones Blvd.,#F",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89146",
+                    "county": "Clark"
+                },
+                "phone": "(702) 919-0691",
+                "distance": 282.0,
+                "providerLocationKey": "6135105091507781-3319089338217107",
+                "id": 3319089338217107,
+                "latitude": 36.13526,
+                "longitude": -115.22445,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "3319089338217107"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|13834|2980 S Jones BlvdFLas VegasNV89146"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingSome",
+                    "style": "warning",
+                    "messages": [
+                        {
+                            "content": "Accepting some new patients: 10 - 150 years old",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1630,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1630,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1630,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1630,
+                        "friHourFrom": 800,
+                        "friHourTo": 1630,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 919-0691",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.a1endocrinology.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "drmichaeluzmann@gmail.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 703-1140",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Spanish"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 7134181081365750,
+                            "locationId": 3319089338217107,
+                            "name": "A1 Endocrinology",
+                            "address": {
+                                "line1": "2980 S. Jones Blvd.,#F",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89146",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "University Of Toledo",
+                            "yearGraduated": "2007"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1265622260"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|13834|2980 S Jones BlvdFLas VegasNV89146",
+            "id": 6135105091507781,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Samuel",
+                "lastName": "Ward",
+                "fullName": "Samuel Ward"
+            },
+            "location": {
+                "address": {
+                    "line1": "8930 W. Sunset Rd., #140",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89148",
+                    "county": "Clark"
+                },
+                "phone": "(702) 862-8226",
+                "distance": 285.4,
+                "providerLocationKey": "5350466470765375-8036269875926810",
+                "id": 8036269875926810,
+                "latitude": 36.07186,
+                "longitude": -115.28709,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "8036269875926810"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3653169|8930 W Sunset Rd 140Las VegasNV89148"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 862-8226",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.intermountainnv.org"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 862-8227",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 2305478885176263,
+                            "locationId": 8036269875926810,
+                            "name": "Intermountain Healthcare",
+                            "address": {
+                                "line1": "8930 W. Sunset Rd., #140",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89148",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": []
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1063975225"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3653169|8930 W Sunset Rd 140Las VegasNV89148",
+            "id": 5350466470765375,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Karla",
+                "middleName": "C",
+                "lastName": "Detoya",
+                "fullName": "Karla C Detoya"
+            },
+            "location": {
+                "address": {
+                    "line1": "4475 S. Eastern Ave.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89119",
+                    "county": "Clark"
+                },
+                "phone": "(702) 877-5199",
+                "distance": 285.4,
+                "providerLocationKey": "8232047820247366-1685231712569613",
+                "id": 1685231712569613,
+                "latitude": 36.107758,
+                "longitude": -115.12059,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "1685231712569613"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2324022|4475 S Eastern AveLas VegasNV89119"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1900,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1900,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1900,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1900,
+                        "friHourFrom": 700,
+                        "friHourTo": 1900,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 877-5199",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.smalv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 650-2146",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Filipino"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 2323169976557180,
+                            "locationId": 1685231712569613,
+                            "name": "Southwest Medical Associates",
+                            "address": {
+                                "line1": "4475 S. Eastern Ave.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89119",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "University Of The Phillipines School Of Medicine",
+                            "yearGraduated": "2011"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": [
+                        "Compliant Exam Rooms"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Parking",
+                        "Restroom"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1710320171"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Pacific Islander"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2324022|4475 S Eastern AveLas VegasNV89119",
+            "id": 8232047820247366,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Sabita",
+                "lastName": "Moktan-sheikhai",
+                "fullName": "Sabita Moktan-sheikhai"
+            },
+            "location": {
+                "address": {
+                    "line1": "4475 S. Eastern Ave.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89119",
+                    "county": "Clark"
+                },
+                "phone": "(702) 877-5199",
+                "distance": 285.4,
+                "providerLocationKey": "8071452119840527-1685231712569613",
+                "id": 1685231712569613,
+                "latitude": 36.107758,
+                "longitude": -115.12059,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "1685231712569613"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|20292|4475 S Eastern AveLas VegasNV89119"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1900,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1900,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1900,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1900,
+                        "friHourFrom": 700,
+                        "friHourTo": 1900,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 877-5199",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.smalv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 650-2146",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 2323169976557180,
+                            "locationId": 1685231712569613,
+                            "name": "Southwest Medical Associates",
+                            "address": {
+                                "line1": "4475 S. Eastern Ave.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89119",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "MD",
+                            "institution": "North Bengal Medical College",
+                            "yearGraduated": "1986"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Internal Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": [
+                        "Compliant Exam Rooms"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Parking",
+                        "Restroom"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1720031255"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "White"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|20292|4475 S Eastern AveLas VegasNV89119",
+            "id": 8071452119840527,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "MD"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Mandeep",
+                "lastName": "Gill",
+                "fullName": "Mandeep Gill"
+            },
+            "location": {
+                "address": {
+                    "line1": "229 N. PECOS RD., #100",
+                    "city": "Henderson",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89074",
+                    "county": "Clark"
+                },
+                "phone": "(702) 605-5750",
+                "distance": 289.9,
+                "providerLocationKey": "1357567359497640-6545717422315958",
+                "id": 6545717422315958,
+                "latitude": 36.04422,
+                "longitude": -115.101,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "6545717422315958"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|2305338|229 N PECOS RD 100HendersonNV89074"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 605-5750",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.lasvegasendocrinology.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 605-5751",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Punjabi",
+                        "Hindi",
+                        "Urdu"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 7804347037377903,
+                            "locationId": 6545717422315958,
+                            "name": "Las Vegas Endocrinology",
+                            "address": {
+                                "line1": "229 N. PECOS RD., #100",
+                                "city": "Henderson",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89074",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "Residency",
+                            "institution": "Family Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1992232334"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|2305338|229 N PECOS RD 100HendersonNV89074",
+            "id": 1357567359497640,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Quang",
+                "middleName": "T",
+                "lastName": "Nguyen",
+                "fullName": "Quang T Nguyen"
+            },
+            "location": {
+                "address": {
+                    "line1": "229 N. PECOS RD., #100",
+                    "city": "Henderson",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89074",
+                    "county": "Clark"
+                },
+                "phone": "(702) 605-5750",
+                "distance": 289.9,
+                "providerLocationKey": "5551517274965279-6545717422315958",
+                "id": 6545717422315958,
+                "latitude": 36.04422,
+                "longitude": -115.101,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "6545717422315958"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|10613|229 N PECOS RD 100HendersonNV89074"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Endocrinology"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 700,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 700,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 700,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 700,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": true
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 605-5750",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.lasvegasendocrinology.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 605-5751",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Vietnamese"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 7804347037377903,
+                            "locationId": 6545717422315958,
+                            "name": "Las Vegas Endocrinology",
+                            "address": {
+                                "line1": "229 N. PECOS RD., #100",
+                                "city": "Henderson",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89074",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "DO",
+                            "institution": "Arizona College Of Osteopathic Medicine",
+                            "yearGraduated": "2003"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": [
+                        "Offers evening and/or weekend hours"
+                    ]
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1053516542"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|10613|229 N PECOS RD 100HendersonNV89074",
+            "id": 5551517274965279,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 18,
+    "pageStartNumber": 1,
+    "pageEndNumber": 18,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "d73032a5-7349-45f8-a07a-ced5c9e28d64",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}

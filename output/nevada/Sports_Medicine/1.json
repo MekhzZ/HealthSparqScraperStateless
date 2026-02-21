@@ -1,0 +1,1902 @@
+{
+    "providerResults": [
+        {
+            "provider": {
+                "fullName": "Desert Orthopedic Center"
+            },
+            "location": {
+                "name": "Desert Orthopedic Center",
+                "address": {
+                    "line1": "8402 W. Centennial Pkwy.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89149",
+                    "county": "Clark"
+                },
+                "phone": "(702) 731-1616",
+                "distance": 271.7,
+                "providerLocationKey": "3451515163952634-1296377953117098",
+                "id": 1296377953117098,
+                "latitude": 36.277576,
+                "longitude": -115.282906,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "affiliationCount": {
+                    "groupCount": 27,
+                    "hospitalCount": 0
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 5,
+            "searchRelevantLocationIds": [
+                "1296377953117098",
+                "3988549808466036",
+                "5052731966391418",
+                "297365208904297",
+                "4057428323606891"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1011696|8402 W Centennial PkwyLas VegasNV89149"
+            ],
+            "totalLocationCount": 5,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Orthopedic Surgery",
+                        "Pain Management",
+                        "Podiatry",
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 731-1616",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.doclv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 869-3542",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts",
+                        "Radiologic Equipment"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1548235302"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1011696|8402 W Centennial PkwyLas VegasNV89149",
+            "id": 3451515163952634,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Jason",
+                "middleName": "H",
+                "lastName": "Dorian",
+                "fullName": "Jason H Dorian"
+            },
+            "location": {
+                "address": {
+                    "line1": "2724 N. Tenaya Way, Fl. 2",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 992-6888",
+                "distance": 276.7,
+                "providerLocationKey": "4729572888214129-8658121729310717",
+                "id": 8658121729310717,
+                "latitude": 36.209793,
+                "longitude": -115.246704,
+                "pcp": {
+                    "eligible": true,
+                    "selectable": true
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "8658121729310717",
+                "2041497195119654"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3376989|2724 N Tenaya Way Fl 2Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.pcp.true",
+                    "style": "success"
+                },
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Family Practice",
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 992-6888",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.unlvhealth.org"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 992-6880",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Armenian"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://www.osteopathic.org/inside-aoa/development/aoa-board-certification/Pages/default.aspx",
+                        "boardCertification": [
+                            "Family Practice"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 6717704589214762,
+                            "locationId": 8658121729310717,
+                            "name": "UNLV Medicine",
+                            "address": {
+                                "line1": "2724 N. Tenaya Way, Fl. 2",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": "1587-0187"
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "DO",
+                            "institution": "College Of Osteopathic Medicine/Pacific",
+                            "yearGraduated": "2020"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Family Medicine"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1326540519"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3376989|2724 N Tenaya Way Fl 2Las VegasNV89128",
+            "id": 4729572888214129,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "David",
+                "middleName": "S",
+                "lastName": "Kramer",
+                "fullName": "David S Kramer"
+            },
+            "location": {
+                "address": {
+                    "line1": "2724 N. Tenaya Way, Fl. 2",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 992-6888",
+                "distance": 276.7,
+                "providerLocationKey": "2091934030481807-8658121729310717",
+                "id": 8658121729310717,
+                "latitude": 36.209793,
+                "longitude": -115.246704,
+                "pcp": {
+                    "eligible": true,
+                    "selectable": true
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 2,
+            "searchRelevantLocationIds": [
+                "8658121729310717",
+                "2041497195119654"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|19058|2724 N Tenaya Way Fl 2Las VegasNV89128"
+            ],
+            "totalLocationCount": 2,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.pcp.true",
+                    "style": "success"
+                },
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Family Practice",
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 992-6888",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.unlvhealth.org"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 992-6880",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://www.osteopathic.org/inside-aoa/development/aoa-board-certification/Pages/default.aspx",
+                        "boardCertification": [
+                            "Family Practice"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 6717704589214762,
+                            "locationId": 8658121729310717,
+                            "name": "UNLV Medicine",
+                            "address": {
+                                "line1": "2724 N. Tenaya Way, Fl. 2",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": "1587-0084"
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "DO",
+                            "institution": "Kansas City University Of Medicine And Biosciences",
+                            "yearGraduated": "2014"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Family Practice"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1932527553"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "White"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|19058|2724 N Tenaya Way Fl 2Las VegasNV89128",
+            "id": 2091934030481807,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Kevin",
+                "middleName": "M",
+                "lastName": "Mailland",
+                "fullName": "Kevin M Mailland"
+            },
+            "location": {
+                "address": {
+                    "line1": "2724 N. Tenaya Way, Fl. 2",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89128",
+                    "county": "Clark"
+                },
+                "phone": "(702) 992-6888",
+                "distance": 276.7,
+                "providerLocationKey": "1277183685660415-8658121729310717",
+                "id": 8658121729310717,
+                "latitude": 36.209793,
+                "longitude": -115.246704,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "8658121729310717"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|16998|2724 N Tenaya Way Fl 2Las VegasNV89128"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 992-6888",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.unlvhealth.org"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 992-6880",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Male"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English",
+                        "Spanish"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://www.osteopathic.org/inside-aoa/development/aoa-board-certification/Pages/default.aspx",
+                        "boardCertification": [
+                            "Family Practice"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 6717704589214762,
+                            "locationId": 8658121729310717,
+                            "name": "UNLV Medicine",
+                            "address": {
+                                "line1": "2724 N. Tenaya Way, Fl. 2",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89128",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "DO",
+                            "institution": "Touro University - Nv",
+                            "yearGraduated": "2013"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Family Practice"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": [
+                        {
+                            "providerId": 2226470405323746,
+                            "locationId": 3603202070583761,
+                            "name": "UMC",
+                            "address": {
+                                "line1": "1800 W. Charleston Blvd.",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89102",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1992047047"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|16998|2724 N Tenaya Way Fl 2Las VegasNV89128",
+            "id": 1277183685660415,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "fullName": "Advanced Orthopedics & Sports Medicine"
+            },
+            "location": {
+                "name": "Advanced Orthopedics & Sports Medicine",
+                "address": {
+                    "line1": "8230 W. Sahara Ave.",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89117",
+                    "county": "Clark"
+                },
+                "phone": "(702) 740-5327",
+                "distance": 280.7,
+                "providerLocationKey": "1692060590281965-7118351312351506",
+                "id": 7118351312351506,
+                "latitude": 36.14452,
+                "longitude": -115.27134,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "affiliationCount": {
+                    "groupCount": 8,
+                    "hospitalCount": 0
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 4,
+            "searchRelevantLocationIds": [
+                "2188889815691535",
+                "7118351312351506",
+                "4337505551913193",
+                "7354755565019196"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|1007178|8230 W Sahara AveLas VegasNV89117"
+            ],
+            "totalLocationCount": 4,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.offers-video",
+                    "style": "default"
+                },
+                {
+                    "labelKey": "",
+                    "messages": [
+                        {
+                            "content": "Accepting new patients: None. Contact provider to ask if they are taking new patients",
+                            "type": "important",
+                            "links": []
+                        }
+                    ]
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Orthopedic Surgery",
+                        "Podiatry",
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 740-5327",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.aosmlv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 740-5328",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": [
+                        {
+                            "insurerCode": "HPNSHL_I",
+                            "type": "TELEMEDICINE",
+                            "info": ""
+                        }
+                    ]
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1114029287"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "Yes"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|1007178|8230 W Sahara AveLas VegasNV89117",
+            "id": 1692060590281965,
+            "providerCategoryCode": "O",
+            "degreeCredentials": [],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Denice",
+                "lastName": "Ichinoe",
+                "fullName": "Denice Ichinoe"
+            },
+            "location": {
+                "address": {
+                    "line1": "5320 S. Rainbow Blvd., #260",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89118",
+                    "county": "Clark"
+                },
+                "phone": "(702) 405-8150",
+                "distance": 284.7,
+                "providerLocationKey": "2738475741530259-2041497195119654",
+                "id": 2041497195119654,
+                "latitude": 36.091766,
+                "longitude": -115.24213,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "2041497195119654"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|3770094|5320 S Rainbow Blvd 260Las VegasNV89118"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 405-8150",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.unlvhealth.org"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 405-8116",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification"
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 6717704589214762,
+                            "locationId": 2041497195119654,
+                            "name": "UNLV Medicine",
+                            "address": {
+                                "line1": "5320 S. Rainbow Blvd., #260",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89118",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": []
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": []
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|3770094|5320 S Rainbow Blvd 260Las VegasNV89118",
+            "id": 2738475741530259,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        },
+        {
+            "provider": {
+                "firstName": "Jessica",
+                "middleName": "R",
+                "lastName": "Zarndt",
+                "fullName": "Jessica R Zarndt"
+            },
+            "location": {
+                "address": {
+                    "line1": "8205 W. Warm Springs Rd., #250",
+                    "city": "Las Vegas",
+                    "state": "NV",
+                    "country": "US",
+                    "zip": "89113",
+                    "county": "Clark"
+                },
+                "phone": "(702) 227-2152",
+                "distance": 286.7,
+                "providerLocationKey": "8936501699900196-5052731966391418",
+                "id": 5052731966391418,
+                "latitude": 36.05483,
+                "longitude": -115.27088,
+                "pcp": {
+                    "eligible": false,
+                    "selectable": false
+                },
+                "rewardable": false
+            },
+            "searchRelevantLocationCount": 1,
+            "searchRelevantLocationIds": [
+                "5052731966391418"
+            ],
+            "sourceProviderKeys": [
+                "HPNSHL_S|12544|8205 W Warm Springs Rd 250Las VegasNV89113"
+            ],
+            "totalLocationCount": 1,
+            "elevatedAttributes": [
+                {
+                    "labelKey": "elevated.anp.acceptingAll",
+                    "style": "success",
+                    "messages": []
+                }
+            ],
+            "attributes": [
+                {
+                    "key": "SPECIALTY",
+                    "name": "Specialties",
+                    "value": [
+                        "Sports Medicine"
+                    ]
+                },
+                {
+                    "key": "OFFICE_HOURS",
+                    "name": "Office hours",
+                    "value": {
+                        "monHourFrom": 800,
+                        "monHourTo": 1700,
+                        "tueHourFrom": 800,
+                        "tueHourTo": 1700,
+                        "wedHourFrom": 800,
+                        "wedHourTo": 1700,
+                        "thuHourFrom": 800,
+                        "thuHourTo": 1700,
+                        "friHourFrom": 800,
+                        "friHourTo": 1700,
+                        "satHourFrom": 0,
+                        "satHourTo": 0,
+                        "sunHourFrom": 0,
+                        "sunHourTo": 0,
+                        "isExtended": false
+                    }
+                },
+                {
+                    "key": "CONTACT",
+                    "name": "Contact",
+                    "value": [
+                        {
+                            "type": "phone",
+                            "label": "Main",
+                            "values": [
+                                {
+                                    "display": "(702) 227-2152",
+                                    "url": null
+                                }
+                            ]
+                        },
+                        {
+                            "type": "url",
+                            "label": "Web contact",
+                            "values": [
+                                {
+                                    "display": "",
+                                    "url": "https://www.doclv.com"
+                                }
+                            ]
+                        },
+                        {
+                            "type": "email",
+                            "label": "Email",
+                            "values": [
+                                {
+                                    "display": "None",
+                                    "url": ""
+                                }
+                            ]
+                        },
+                        {
+                            "type": "fax",
+                            "label": "Physical Fax",
+                            "values": [
+                                {
+                                    "display": "(702) 252-0369",
+                                    "url": null
+                                }
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "key": "GENDER",
+                    "name": "Gender",
+                    "value": "Female"
+                },
+                {
+                    "key": "PROVIDER_LANGUAGES",
+                    "name": "Languages spoken",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "BOARD_CERTIFICATION",
+                    "name": "Board certification",
+                    "value": {
+                        "link": "http://www.osteopathic.org/inside-aoa/development/aoa-board-certification/Pages/default.aspx",
+                        "boardCertification": [
+                            "Family Practice",
+                            "Sports Medicine"
+                        ]
+                    }
+                },
+                {
+                    "key": "GROUP_AFFILIATIONS",
+                    "name": "Group affiliations",
+                    "value": [
+                        {
+                            "providerId": 3451515163952634,
+                            "locationId": 5052731966391418,
+                            "name": "Desert Orthopedic Center",
+                            "address": {
+                                "line1": "8205 W. Warm Springs Rd., #250",
+                                "city": "Las Vegas",
+                                "state": "NV",
+                                "country": "US",
+                                "zip": "89113",
+                                "county": "Clark"
+                            },
+                            "inNetwork": true
+                        }
+                    ]
+                },
+                {
+                    "key": "CLIENT_LOCATION_ID",
+                    "name": "Provider ID",
+                    "value": ""
+                },
+                {
+                    "key": "EDUCATION",
+                    "name": "Education",
+                    "value": [
+                        {
+                            "code": "DO",
+                            "institution": "Touro University - Nv",
+                            "yearGraduated": "2008"
+                        },
+                        {
+                            "code": "Residency",
+                            "institution": "Family Practice"
+                        }
+                    ]
+                },
+                {
+                    "key": "HOSPITAL_AFFILIATIONS",
+                    "name": "Hospital affiliations",
+                    "value": []
+                },
+                {
+                    "key": "REMOTE_SERVICES",
+                    "name": "Remote services",
+                    "value": []
+                },
+                {
+                    "key": "QUALITY",
+                    "name": "HOSPITAL QUALITY",
+                    "value": {
+                        "recognitionGroups": [],
+                        "hasQuality": false
+                    }
+                },
+                {
+                    "key": "QUALITY_SCORE",
+                    "name": "HOSPITAL GRADE"
+                },
+                {
+                    "key": "STAFF_LANGUAGES",
+                    "name": "Staff languages",
+                    "value": [
+                        "English"
+                    ]
+                },
+                {
+                    "key": "LOCATION_SERVICES",
+                    "name": "Location services",
+                    "value": []
+                },
+                {
+                    "key": "AREA_OF_FOCUS",
+                    "name": "Areas of focus",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADA",
+                    "name": "ADA Compliance",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ADAACC",
+                    "name": "ADA Accessible",
+                    "value": [
+                        "Exam Table/Chairs",
+                        "Scales",
+                        "Portable Lifts",
+                        "Radiologic Equipment"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_NPI",
+                    "name": "NPI",
+                    "value": [
+                        "1164670550"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_SPECPAN",
+                    "name": "Specialist Panel Status",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_CULTCOMP",
+                    "name": "Cultural Competency",
+                    "value": [
+                        "No"
+                    ]
+                },
+                {
+                    "key": "CCA_GROUP_KEY_PATAGEGRP",
+                    "name": "Patient Age Group",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_FACSERV",
+                    "name": "Office Services",
+                    "value": []
+                },
+                {
+                    "key": "CCA_GROUP_KEY_ETH",
+                    "name": "Provider Ethnicity",
+                    "value": [
+                        "Unavailable"
+                    ]
+                }
+            ],
+            "messages": [],
+            "singleAttributes": [],
+            "reviewsKey": "HPNSHL_S|12544|8205 W Warm Springs Rd 250Las VegasNV89113",
+            "id": 8936501699900196,
+            "providerCategoryCode": "P",
+            "degreeCredentials": [
+                "DO"
+            ],
+            "augmented": false
+        }
+    ],
+    "totalNumberOfResults": 7,
+    "pageStartNumber": 1,
+    "pageEndNumber": 7,
+    "pageNumber": 1,
+    "pageSize": 100,
+    "maxProvidersAllowed": 300,
+    "sort": "BEST_MATCH",
+    "sortOptions": [
+        {
+            "value": "BEST_MATCH",
+            "translationKey": "sortCriteria_Best_Match"
+        },
+        {
+            "value": "DISTANCE",
+            "translationKey": "sortCriteria_Distance_(Closest)"
+        },
+        {
+            "value": "NAME_ASC",
+            "translationKey": "sortCriteria_Name_(A-Z)"
+        },
+        {
+            "value": "NAME_DESC",
+            "translationKey": "sortCriteria_Name_(Z-A)"
+        },
+        {
+            "value": "QUALITY_SCORE",
+            "translationKey": "sortCriteria_Quality_Score"
+        }
+    ],
+    "alternateSearchSuggestions": [],
+    "searchRequestKey": "7d5edfb1-5466-4534-a146-a8f0840b5bd4",
+    "dataBuild": {
+        "etlId": "prep_20260219_183050-20260220t132700z",
+        "indexId": "prep_20260219_183050-20260220t132700z-20260220061847"
+    }
+}
