@@ -1,4 +1,4 @@
-# HealthSparq Provider Directory Scraper Round 2
+# HealthSparq Provider Data Extraction & Sharding
 
 ## Overview
 This repository contains a data synchronization engine designed to aggregate provider information from the HealthSparq Nevada Medicaid portal. The project successfully navigated a high-security environment (Imperva WAF) to retrieve **3,865** unique provider records, bypassing the platform's 300-result visibility cap through advanced sharding and stateless authentication.
